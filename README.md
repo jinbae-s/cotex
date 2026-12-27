@@ -1,4 +1,4 @@
-# cotex
+# COTEX
 
 Train Metis or DeepEyesV2 on OCR, detection and depth tasks with sequential SFT and HDPO.
 
