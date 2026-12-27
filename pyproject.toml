@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cotex"
+version = "0.1.0"
+description = "Sequential visual tool learning with Metis and DeepEyesV2"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy>=1.26,<3", "pandas>=2.2,<3", "pillow>=10", "requests>=2.32",
+]
+
+[project.optional-dependencies]
+train = [
+  "torch==2.8.0", "torchvision==0.23.0", "transformers==4.57.1",
+  "peft==0.19.1", "accelerate>=1.10,<2", "pyarrow>=18",
+  "safetensors>=0.5", "qwen-vl-utils>=0.0.14", "einops>=0.8",
+]
+tools = [
+  "torch==2.8.0", "torchvision==0.23.0", "transformers==4.57.1",
+  "opencv-python-headless>=4.10", "ray>=2.40,<3", "black>=24",
+  "fastapi>=0.115", "uvicorn>=0.30", "pydantic>=2.9,<3", "tqdm>=4.66",
+  "ipython>=8", "traitlets>=5", "jupyter-client>=8", "ipykernel>=6",
+  "matplotlib>=3.9", "psutil>=6", "regex", "pyyaml>=6", "einops>=0.8",
+]
+
+[project.scripts]
+cotex = "cotex.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cotex", "cotex.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "prompts/*.txt"]
+
+[tool.setuptools]
+license-files = ["LICENSE"]

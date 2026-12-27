@@ -1,0 +1,43 @@
+{
+  "name": "BA Depth SFT to unprojected task-routed HDPO",
+  "algorithm": "HDPO",
+  "rows": {
+    "ocr": 166,
+    "detection": 87,
+    "depth": 77
+  },
+  "questions": 330,
+  "steps": 42,
+  "global_batch": 8,
+  "rollouts_per_question": 16,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": -1,
+  "epochs": 1,
+  "lr": 1e-06,
+  "w_acc": 1.0,
+  "w_eff": 0,
+  "seed": 23,
+  "shuffle_once": true,
+  "ICL": {
+    "ocr": 0,
+    "detection": 0,
+    "depth": 0
+  },
+  "search": false,
+  "judge": false,
+  "min_pixels": 65536,
+  "max_pixels": 16777216,
+  "max_context_tokens": 128000,
+  "max_turns": 10,
+  "max_action_tokens": 8192,
+  "max_response_tokens": 8192,
+  "system_SHA256": {
+    "ocr": "86a1bfdec3f72b4fd13be8bd951bff63c038a67001807944674c7be49585716e",
+    "detection": "70e8258ad39eae5dc5912436ffe344bd101d66f90269921df033c08101b3091d",
+    "depth": "b8141e0d479d765b82ba763e93521cd8bc8102ba166cd11dfd535f9e204b7077"
+  },
+  "trainable": "Per-example task A/B64 only; no B projection or constrained optimizer states",
+  "optimizer": "separate AdamW states/clocks per task, zero weight decay, grad clip1",
+  "reward": "0.9 correctness + 0.1 format"
+}

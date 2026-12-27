@@ -1,0 +1,32 @@
+{
+  "method": "BA with FP32 projection of B gradient, B weight and AdamW first moment into the fixed 96-example Call space orthogonal to Selection64",
+  "protected_selection_rank": 64,
+  "task_lora_rank": 64,
+  "alpha": 128,
+  "lr": 1e-06,
+  "batch": 8,
+  "epochs": 1,
+  "seed": 23,
+  "shuffle": false,
+  "min_pixels": 65536,
+  "max_pixels": 16777216,
+  "max_length": 4096,
+  "calibration_rows": 96,
+  "stages": {
+    "ocr": {
+      "rank": 64,
+      "rows": 4600,
+      "steps": 575
+    },
+    "detection": {
+      "rank": 128,
+      "rows": 739,
+      "steps": 93
+    },
+    "depth": {
+      "rank": 192,
+      "rows": 834,
+      "steps": 105
+    }
+  }
+}

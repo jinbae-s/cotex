@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Preserve original prompt hashes, including intentional trailing spaces.
+cotex/models/*/prompts/*.txt -text whitespace=-blank-at-eol

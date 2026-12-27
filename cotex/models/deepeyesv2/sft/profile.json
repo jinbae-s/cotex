@@ -1,0 +1,46 @@
+{
+  "stages": {
+    "ocr": {
+      "task": "ocr",
+      "dataset_sha256": "46b56d8ec5aaea701dab81cc037f31255736bd8ee164ba031ea76379b83c8f89",
+      "system_SHA256": "9654832235e0635e51a5fc8de05a63d0db5350216c55f4b1cb6a2b18bc4fbb52",
+      "train_rows": 1463,
+      "total_steps": 183,
+      "last_batch_size": 7,
+      "max_length": 4096,
+      "lr": 1e-06,
+      "frozen_prefix_rank": 0,
+      "additional_protected_rank": 0,
+      "output_adapter_rank": 64,
+      "dataset_generation": "original"
+    },
+    "detection": {
+      "task": "detection",
+      "dataset_sha256": "de18ba6fd58c37ba5671c2fda0173fc665fe2bdd370198cddc373ad67cad65e7",
+      "system_SHA256": "65aa3ceabd97afda2d7d32040fce9d994c86b7614452570fb8143436081006b6",
+      "train_rows": 739,
+      "total_steps": 93,
+      "last_batch_size": 3,
+      "max_length": 4096,
+      "lr": 1e-06,
+      "frozen_prefix_rank": 64,
+      "additional_protected_rank": 64,
+      "output_adapter_rank": 128,
+      "dataset_generation": "original"
+    },
+    "depth": {
+      "task": "depth",
+      "dataset_sha256": "6f8834056899006565a8f3d3045a5644e93fbf002091c13e0e1eb27d93cdd439",
+      "system_SHA256": "1aa45f0b9e95dc75b914d106876edb1f98b428abbbe0fc1e7806d30042bcdcf9",
+      "train_rows": 834,
+      "total_steps": 105,
+      "last_batch_size": 2,
+      "max_length": 4096,
+      "lr": 1e-06,
+      "frozen_prefix_rank": 128,
+      "additional_protected_rank": 128,
+      "output_adapter_rank": 192,
+      "dataset_generation": "original"
+    }
+  }
+}

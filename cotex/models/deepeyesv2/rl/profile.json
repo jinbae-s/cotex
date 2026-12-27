@@ -1,0 +1,41 @@
+{
+  "name": "DeepEyesV2 Final RCA Depth original task-routed HDPO",
+  "algorithm": "HDPO",
+  "rows": {
+    "ocr": 166,
+    "detection": 87,
+    "depth": 77
+  },
+  "questions": 330,
+  "steps": 42,
+  "global_batch": 8,
+  "rollouts_per_question": 16,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": -1,
+  "epochs": 1,
+  "lr": 1e-06,
+  "w_acc": 1.0,
+  "w_eff": 0.15,
+  "seed": 23,
+  "shuffle_once": true,
+  "ICL": {
+    "ocr": 0,
+    "detection": 0,
+    "depth": 0
+  },
+  "search": false,
+  "judge": false,
+  "min_pixels": 3136,
+  "max_pixels": 12845056,
+  "max_context_tokens": 16384,
+  "max_turns": 10,
+  "max_action_tokens": 8192,
+  "max_response_tokens": 8192,
+  "system_SHA256": "1aa45f0b9e95dc75b914d106876edb1f98b428abbbe0fc1e7806d30042bcdcf9",
+  "trainable": "Per-example task A/B64 only; no B projection or constrained optimizer states",
+  "optimizer": "separate AdamW states/clocks per task, zero weight decay, grad clip1",
+  "reward": "0.9 correctness + 0.1 format and conditional tool efficiency 0.15",
+  "w_tool": 0.15,
+  "max_prompt_tokens": 8192
+}
